@@ -1,7 +1,7 @@
 {
-  "name": "@lexical/react-rich-example",
+  "name": "Editor",
   "private": true,
-  "version": "0.34.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,16 +10,30 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@lexical/react": "0.34.0",
+    "@excalidraw/excalidraw": "^0.18.0",
+    "@heroicons/react": "^2.2.0",
+    "@lexical/code-shiki": "^0.34.0",
+    "@lexical/file": "^0.34.0",
+    "@lexical/react": "^0.34.0",
+    "@tailwindcss/vite": "^4.1.11",
+    "date-fns": "^4.1.0",
+    "docx": "^9.5.1",
+    "html-to-docx": "^1.8.0",
+    "katex": "^0.16.22",
     "lexical": "0.34.0",
+    "lodash-es": "^4.17.21",
     "prettier": "^3.6.2",
-    "react": "^19.1.1",
-    "react-dom": "^19.1.1"
+    "react": "18.3.1",
+    "react-day-picker": "^9.8.1",
+    "react-dom": "18.3.1",
+    "tailwindcss": "^4.1.11",
+    "y-websocket": "^3.0.0"
   },
   "devDependencies": {
+    "@types/html-to-docx": "^1.8.0",
     "@types/node": "^24.2.1",
-    "@types/react": "^18.2.59",
-    "@types/react-dom": "^18.2.19",
+    "@types/react": "18.3.23",
+    "@types/react-dom": "18.3.7",
     "@vitejs/plugin-react": "^4.2.1",
     "cross-env": "^7.0.3",
     "typescript": "^5.2.2",

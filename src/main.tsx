@@ -5,18 +5,18 @@
  * LICENSE file in the root directory of this source tree.
  *
  */
-import './styles.css';
+import "./styles.css";
 
-import React from 'react';
-import ReactDOM from 'react-dom/client';
+import React from "react";
+import ReactDOM from "react-dom/client";
 
-import App from '@/App.tsx';
+import App from "@/editor/App.tsx";
+import EditorShell from "@/snippet/snippet.tsx";
 
-ReactDOM.createRoot(document.getElementById('root')!).render(
+ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
     <div className="App">
-      <h1>Upwork Editor</h1>
-      <App />
+      <EditorShell />
     </div>
   </React.StrictMode>,
 );
